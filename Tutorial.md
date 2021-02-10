@@ -3,6 +3,7 @@ This tutorial should give an introduction to trigger algorithm developers how to
 
 ## Overview
 ![Overview DUNE DAQ](https://github.com/DUNE-DAQ/triggermodules/blob/master/doc/overview.png?raw=true)
+`DUNE DAQ` consists of several **Modules** that themselfs consist of **Plugins**. In this tutorial, we will see how to create a **plugin** for the `triggermodules` module.
 
 # Setting up the environment under dunedaq-v2.2.0
 Detailed documentation can be found at
@@ -66,3 +67,11 @@ It simply takes a (shorter) waveform from a `csv` (comma-separated values) file 
 | ... | | | | | | |
 
 # `moo`-based files
+`moo` is a tool for code generation based on `schema` files using either `python` or `jsonnet`.
+A complete `moo` documentation is available 
+We want our module and our plugins to be configurable. 
+Typically, we use three different kinds of `moo` source files in the `schema` folder of a module.
+* the plugin schema
+* the plugin make
+* the app / command facility
+We will give a short introductions to all of them. An exhaustive documentation is available [here](https://brettviren.github.io/moo/moo.html).
