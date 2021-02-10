@@ -53,3 +53,16 @@ done
 ```
 
 You should now have a complete working environment!
+
+# Example
+In this tutorial, we will use
+`$MYDIR/sourcecode/DAQDuneTrigger/Plugins/ TriggerPrimitiveFromFile.cpp` as an example.
+It simply takes a (shorter) waveform from a `csv` (comma-separated values) file indicated by the user, formatted as follows:
+
+| time_start | time_over_threshold | time_peak | channel | adc_integral | detid | type |
+| --- | --- | --- | --- | --- | --- | --- |
+| _value_, | _value_, | _value_, | _value_, | _value_, | _value_, | _value_, | _value_, |
+| ... | | | | | | |
+| ... | | | | | | |
+
+# `moo`-based files
