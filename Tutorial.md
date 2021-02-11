@@ -7,7 +7,7 @@ This tutorial should give an introduction to trigger algorithm developers how to
 
 # Setting up the environment under dunedaq-v2.2.0
 Detailed documentation can be found at
-https://github.com/DUNE- DAQ/appfwk/wiki/Compiling-and-running-under-v2.2.0
+https://github.com/DUNE-DAQ/appfwk/wiki/Compiling-and-running-under-v2.2.0
 
 ## Environmental variables
 We want to work with a specific tag/version, and within a specific working directory. In our example, we use:
