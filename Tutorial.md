@@ -1,5 +1,5 @@
 # Introduction
-This tutorial should give an introduction to trigger algorithm developers how to set up the environment needed, make changed, compile, build and run the system
+This tutorial should give an introduction to trigger algorithm developers how to set up the environment needed, make changed, compile, build and run the system. The tutorial is based on [this presentation](https://indico.fnal.gov/event/47054/contributions/207916/attachments/139890/175719/tutorial-Feb2021.pdf), which also provides further information regarding the `triggeralgs` module.
 
 ## Overview
 ![Overview DUNE DAQ](https://github.com/DUNE-DAQ/triggermodules/blob/master/doc/overview.png?raw=true)
