@@ -66,7 +66,7 @@ It simply takes a (shorter) waveform from a `csv` (comma-separated values) file 
 
 | time_start | time_over_threshold | time_peak | channel | adc_integral | detid | type |
 | --- | --- | --- | --- | --- | --- | --- |
-| _value_, | _value_, | _value_, | _value_, | _value_, | _value_, | _value_, | _value_, |
+| _value_, | _value_, | _value_, | _value_, | _value_, | _value_, | _value_, | _value_ |
 | ... | | | | | | |
 | ... | | | | | | |
 
