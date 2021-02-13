@@ -291,7 +291,7 @@ dbt-build.sh --install
 In order to run, you have to load the run environment first:
 
 ```Shell
-dbt-setup-run-environment
+dbt-setup-runtime-environment
 ```
 
 Now, you should be able to run by passing the command facility you compiled from the app:
