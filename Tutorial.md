@@ -116,16 +116,14 @@ const nlohmann::json& config /*args*/)
 As you can see, the configuration object is passed as `config` and is gotten using `config.get<triggerprimitivefromfile::Conf>()`. Its members can be called individually.
 
 ### Compilation
-The compilation is done using `moo` that was loaded by `daq-buildtools`. At some point, is will be automatically done by the `build` process at some point, but it requires manual compilation now.
+The compilation is done automatically during the build process. Please be sure to include `Nljs.hpp` in the `src/triggermodules/$YOURMODULE` directory in your plugin file.
 
-The two commands run from `using for compilation are:
+If there is the need for manual code generation, the two commands run from Shell are:
 
 ```Shell
 moo -g ’/lang:ocpp.jsonnet’ -M schema -A path=dunedaq.DAQDuneTrigger.triggerprimitivefromfile -A ctxpath=dunedaq -A os=DAQDuneTriggers-TriggerPrimitiveFromFile-schema.jsonnet render omodel.jsonnet ostructs.hpp.j2 > plugins/Structs.hpp
 moo -g ’/lang:ocpp.jsonnet’ -M schema -A path=dunedaq.DAQDuneTrigger.triggerprimitivefromfile -A ctxpath=dunedaq -A os=DAQDuneTriggers-TriggerPrimitiveFromFile-schema.jsonnet render omodel.jsonnet onljs.hpp.j2 > plugins/Nljs.hpp
 ```
-
-For convenience, the output files have already been added to the repository.
 
 ## `make` file
 The `moo` `make` file provides a simple method for generating the configuration object from the app. In our example, it looks like this:
