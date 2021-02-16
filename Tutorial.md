@@ -237,9 +237,9 @@ cmd.stop(){ waitms: 1000},
 How the commands are defined is given by the `appfwk` module, and please refer to the `appfwk` documentation for further information.
 
 ### Compilation
-The app needs to be compiled to a command facility before it can be executed:
+The app needs to be compiled to a command facility before it can be executed. From $MYDIR, run
 ```
-moo compile test_app.jsonnet > test_compiled.json
+moo compile sourcecode/triggermodules/schema/test_app.jsonnet > test_compiled.json
 ```
 
 # Build and run
